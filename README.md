@@ -14,6 +14,13 @@ Each room has a six-character code made from lowercase letters and digits, makin
 - Show a room-expiration countdown. The API rejects expired rooms even if MongoDB's TTL cleanup has not run yet.
 - No account required. Anyone with a room's link or code can access it.
 
+## Screenshots
+
+<p align="center">
+  <img src="frontend/screenshots/homePage.png" alt="QuickText home page" width="48%" />
+  <img src="frontend/screenshots/roomPage.png" alt="QuickText text-sharing room" width="48%" />
+</p>
+
 ## Technologies
 
 - **Frontend:** React 18, React Router, Vite, Tailwind CSS, `qrcode.react`
