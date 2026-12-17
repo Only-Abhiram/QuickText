@@ -92,6 +92,8 @@ Open [http://localhost:5173](http://localhost:5173). For a production frontend b
 
 ## Short demo
 
+[Watch the QuickText video demo](https://drive.google.com/file/d/1Q8nlHDGi2Sn0owoi9s1OR-wMNzY9BNTA/view?usp=sharing).
+
 1. Select **Share text** to create a room.
 2. Add or edit text blocks, then select **Save changes**.
 3. Share the displayed link or QR code with another person.
