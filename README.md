@@ -14,6 +14,12 @@ Each room has a six-character code made from lowercase letters and digits, makin
 - Show a room-expiration countdown. The API rejects expired rooms even if MongoDB's TTL cleanup has not run yet.
 - No account required. Anyone with a room's link or code can access it.
 
+## Known limitations
+
+- Rooms expire 10 minutes after creation; the lifetime is fixed.
+- Anyone with a room link can view and edit its text. There is no user authentication or access control.
+- Synchronization is manual: changes become available after saving, and other users must select **Refresh** to retrieve the latest version. Real-time synchronization is not implemented.
+
 ## Screenshots
 
 <p align="center">
